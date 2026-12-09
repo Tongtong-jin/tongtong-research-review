@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>博士课题进度图 | Tongtong</title>
+<meta name="description" content="Tongtong 的博士研究概览。按章节阅读、圈选文字和分享评阅意见。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="research.css">
+</head>
+<body>
+<div class="shell">
+  <header class="mast">
+    <div class="mast-brand"><span class="mast-mark" aria-hidden="true"></span><div><h1 id="mTitle"></h1><small id="mSub"></small></div></div>
+    <div class="mast-actions">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+      <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+    </div>
+    <button type="button" class="review-primary" id="review-open" aria-haspopup="dialog">评阅留言</button>
+    </div>
+  </header>
+  <div class="notice" id="notice"></div>
+  <section class="review-intro" aria-labelledby="review-intro-title">
+    <div><b id="review-intro-title">欢迎评阅</b><p id="review-intro-copy">点击小节旁的「点评」，或选中一段文字批注。</p></div>
+    <button type="button" class="review-quiet" id="review-general" aria-haspopup="dialog">写整体留言</button>
+  </section>
+  <div class="mobile-nav"><label for="research-nav" id="research-nav-label">跳到章节</label><select id="research-nav"></select></div>
+  <div class="workspace">
+    <aside class="side" id="side" aria-label="Contents"></aside>
+    <main class="panel" id="panel"></main>
+  </div>
+</div>
+<dialog id="review-dialog" aria-labelledby="review-title">
+  <div class="review-drawer-head">
+    <h2 id="review-title">评阅留言</h2>
+    <button type="button" id="review-close" class="review-close" aria-label="关闭">×</button>
+  </div>
+  <div class="review-drawer-body">
+    <div id="review-context" class="review-context" hidden>
+      <b id="review-target"></b>
+      <blockquote id="review-quote" hidden></blockquote>
+    </div>
+    <form id="review-form" hidden>
+      <label for="review-name" id="review-name-label">称呼（选填）</label>
+      <input id="review-name" autocomplete="nickname" maxlength="60">
+      <label for="review-body" id="review-body-label">你的点评</label>
+      <textarea id="review-body" maxlength="2000" required rows="4"></textarea>
+      <p class="review-visibility" id="review-visibility">留言发布后对所有访客可见。</p>
+      <div class="review-form-actions"><button type="submit" class="review-primary" id="review-send">发布留言</button></div>
+    </form>
+    <p id="review-status" class="review-status" role="status" aria-live="polite"></p>
+    <div class="review-thread-header">
+      <h3 id="review-thread-title">留言</h3>
+      <button type="button" class="review-quiet" id="review-all">查看所有留言</button>
+    </div>
+    <div id="review-thread"></div>
+    <button type="button" class="review-quiet" id="review-more" hidden>载入更多</button>
+  </div>
+</dialog>
+<button type="button" class="review-selection" id="review-selection" aria-haspopup="dialog" hidden>点评选中文字</button>
+<script src="research.js" defer></script>
+<script src="review.js" defer></script>
+</body>
+</html>
