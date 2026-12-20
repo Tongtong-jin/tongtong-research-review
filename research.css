@@ -482,3 +482,6 @@ body.review-focus .review-marked.review-focused { outline: 2px solid #ab83c8; ou
   .rq b { flex-basis: auto; }
   .review-thread-header .review-quiet { white-space: normal; }
 }
+
+.upd{margin-left:auto;font:500 11px var(--mono);color:#6b5400;background:#f4e3a8;border-radius:10px;padding:2px 9px;white-space:nowrap;align-self:center}
+.sl .upd,.sbf .upd{margin-left:10px;vertical-align:middle}

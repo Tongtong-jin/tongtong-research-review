@@ -3,7 +3,7 @@
    state: "done" | "doing" | "todo"
    study.stages 顺序固定为 UI.stages；chapter.tasks 里 {study:"s1"} 表示引用某项研究的进度 */
 const DATA = {
-  updated: "2026-12-08",
+  updated: "2026-12-20",
   heroes: {bg:"img/bg.jpg", types:"img/types.jpg", cscw:"img/cscw.jpg", gap:"img/gap.jpg", space:"img/space.jpg", community:"img/community.jpg", dual:"img/dual.jpg"},
   figCaps: {
     bg:{zh:"研究背景：社交网络收窄、参与受限、线上机会与“有意义参与”",en:"Background: narrowing social networks, participation constraints, online opportunities, meaningful participation",ko:"배경: 좁아지는 사회적 관계, 참여 제약, 온라인 기회, 의미 있는 참여"},
@@ -28,16 +28,19 @@ const DATA = {
      note:{zh:"Case 1：前台/后台双智能体方案的 Wizard-of-Oz 探索。",en:"Case 1: Wizard-of-Oz exploration of the frontstage/backstage dual-agent solution.",ko:"Case 1: 무대 앞/뒤 이중 에이전트 방안의 Wizard-of-Oz 탐색."},
      stages:["done","done","done","done","done"]},
     {id:"s7",no:"⑦",name:{zh:"系统综述（澳洲的工作）",en:"Systematic review (Australia work)",ko:"체계적 문헌고찰 (호주 연구)"},kind:{zh:"同步社区 · 综述",en:"Synchronous · review",ko:"동기 커뮤니티 · 고찰"},rq:"RQ2",feeds:["ch3","ch4"],
-     note:{zh:"综述视频会议工具中的 AI 支持，用于梳理设计空间。",en:"Reviews AI support in videoconference tools to map the design space.",ko:"화상회의 도구의 AI 지원을 고찰하여 설계 공간을 정리."},
-find:[{zh:"方法：按 PRISMA 检索 ACM、IEEE、Scopus、Web of Science（截至 2026-06-18），4,319 条记录，筛选后纳入 47 篇。",en:"Method: PRISMA search of ACM, IEEE, Scopus and Web of Science (to 18 Jun 2026); 4,319 records, 47 papers included.",ko:"방법: PRISMA에 따라 ACM, IEEE, Scopus, Web of Science 검색(2026-06-18까지); 4,319건 중 47편 포함."},
-      {zh:"目的：AI 介入分三类：在场与参与、引导与促进、理解与体验。",en:"Aims: presence and participation; guidance and facilitation; sense-making and meeting experience.",ko:"목적: 존재감·참여, 안내·촉진, 이해·경험."},
-      {zh:"技术：规则式、感知式、生成式三层；层次越高，介入越主动、越能理解内容。",en:"Technology: rule-based, perception, generative; higher tiers intervene more proactively and understand content.",ko:"기술: 규칙 기반, 인식, 생성형; 상위일수록 능동적이고 내용을 이해."},
-      {zh:"形态：自我呈现、代理、信息展示、自适应界面、环境式五类；视觉通道最常见。",en:"Forms: self-representation, agent, information display, adaptive interface, ambient; visual is the most common modality.",ko:"형태: 자기표현, 에이전트, 정보 표시, 적응형 인터페이스, 환경형; 시각 모달리티가 가장 흔함."},
-      {zh:"益处：降低社交负担、更多且更均衡的参与、更好的理解与表现、更强的社会感知；证据偏重自评与访谈。",en:"Benefits: lower social burden, more and more balanced participation, better understanding and performance, stronger social perception; evidence leans on self-report and interviews.",ko:"이점: 사회적 부담 감소, 더 많고 균형 잡힌 참여, 이해·성과 향상, 사회적 인식 강화; 증거는 자기보고·인터뷰 위주."},
-      {zh:"限制与张力：信号与内容解读不准；时机、注意力与控制权；影响力、隐私与公平。",en:"Limitations: misread signals and content; timing, attention and control; influence, privacy and fairness.",ko:"한계: 신호·내용 해석 오류; 시점·주의·통제; 영향력·프라이버시·공정성."},
-      {zh:"设计启示：时机与强度、内容组合、化身表达、位置与可见度、角色定位；风险（干扰、负荷、回应成本、隐私与透明）；用户控制。",en:"Design implications: timing and intensity, content mix, avatar expression, placement and visibility, role; risks (interruption, load, response effort, privacy, transparency); user control.",ko:"설계 시사점: 시점·강도, 내용 구성, 아바타 표현, 위치·가시성, 역할; 위험(방해, 부하, 응답 노력, 프라이버시·투명성); 사용자 통제."},
+     note:{zh:"综述视频会议中的 AI 介入如何设计与评估、取得什么结果，用于梳理设计空间。全文稿（1221）已写完，拟投 CSCW。",en:"Reviews how AI interventions in videoconferencing are designed and evaluated and what they achieve, to map the design space. Full-text draft (1221) is written; aimed at CSCW.",ko:"화상회의에서 AI 개입이 어떻게 설계·평가되고 어떤 결과를 내는지 고찰하여 설계 공간을 정리. 전문 초안(1221) 완료, CSCW 투고 예정."},upd:"2026-12-20",
+find:[{zh:"方法：按 PRISMA 检索 ACM、IEEE、Scopus、Web of Science（截至 2026-06-18），共 4,319 条记录；去重后 2,998 条，题录筛选后 289 篇进入全文筛选，最终纳入 47 篇（2011–2026 年，其中 40 篇在 2022 年之后，CHI 与 CSCW 共 20 篇）。",en:"Method: PRISMA search of ACM, IEEE, Scopus and Web of Science (to 18 Jun 2026): 4,319 records, 2,998 after de-duplication, 289 to full-text screening, 47 included (2011–2026; 40 from 2022 on; 20 in CHI and CSCW).",ko:"방법: PRISMA에 따라 ACM, IEEE, Scopus, Web of Science 검색(2026-06-18까지): 4,319건, 중복 제거 후 2,998건, 289편 전문 심사, 최종 47편 포함(2011–2026; 2022년 이후 40편; CHI·CSCW 20편)."},
+      {zh:"场景：15 篇面向特定活动（教育最多，另有头脑风暴、团队入职、演示、非正式社交），32 篇面向一般视频会议。",en:"Settings: 15 papers target a specific activity (education most, plus brainstorming, onboarding, presentations, informal social talk); 32 address video meetings in general.",ko:"상황: 15편은 특정 활동(교육이 가장 많고 브레인스토밍, 팀 온보딩, 발표, 비공식 대화), 32편은 일반 화상회의."},
+      {zh:"目的（RQ1）：AI 介入分三类：在场与参与（26 篇）、会议促进（10 篇）、理解与反思（11 篇）。",en:"Aims (RQ1): presence and participation (26 papers), meeting facilitation (10), understanding and reflection (11).",ko:"목적(RQ1): 존재감·참여(26편), 회의 촉진(10편), 이해·성찰(11편)."},
+      {zh:"评估：多数证据来自参与者的感受。31 篇做了条件对比，38 篇用问卷，37 篇询问感知，只有 7 篇测了任务表现；31 篇的实验在 90 分钟以内，36 篇是研究者设定的任务，只有 4 篇在参与者自己的会议或课程里使用，只有 2 篇跟踪了两周或一个学期。",en:"Evaluation: most evidence is participants' perception. 31 papers compared conditions, 38 used questionnaires, 37 asked about perception, only 7 tested task performance; 31 sessions lasted 90 minutes or less, 36 used researcher-set tasks, only 4 ran in participants' own meetings or courses, and only 2 followed users for two weeks or a semester.",ko:"평가: 증거 대부분이 참여자의 인식. 31편이 조건 비교, 38편이 설문, 37편이 인식 조사, 과제 수행 검증은 7편; 31편이 90분 이내, 36편이 연구자가 정한 과제, 자신의 회의·수업에서 쓴 연구는 4편, 2주~한 학기 추적은 2편."},
+      {zh:"设计（RQ1）：界面分五类——自我呈现、代理、信息展示、自适应界面、环境式；输出以视觉为主（44/47）。技术：感知式最多，其次生成式、规则式；7 篇为 Wizard-of-Oz 或原型。",en:"Design (RQ1): five interfaces — self-representation, agent, information display, adaptive interface, ambient; output is mostly visual (44/47). Technology: perception-based most common, then generative and rule-based; 7 papers are Wizard-of-Oz or prototypes.",ko:"설계(RQ1): 인터페이스 다섯 가지 — 자기표현, 에이전트, 정보 표시, 적응형, 환경형; 출력은 주로 시각(44/47). 기술: 인식 기반이 가장 많고 생성형, 규칙 기반 순; 7편은 Wizard-of-Oz·프로토타입."},
+      {zh:"能动性（RQ1）：AI 与参与者的关系分五种，自主性由低到高——分析工具、受控化身、AI 辅助、代理（替人出席）、独立参与者；能动性是独立于技术能力的设计选择。",en:"Autonomy (RQ1): five AI–participant relationships, from low to high autonomy — analytics tools, controlled avatars, AI-assisted, proxies (attend for a person), independent participants; autonomy is a design choice separate from technical capability.",ko:"자율성(RQ1): AI와 참여자의 관계 다섯 유형, 낮은 자율성에서 높은 자율성 순 — 분석 도구, 제어형 아바타, AI 보조, 대리인(대신 참석), 독립 참여자; 자율성은 기술 능력과 별개의 설계 선택."},
+      {zh:"结果（RQ2）：四类益处——减轻被看见的负担、打开更多参与渠道、让注意力与在场可见、提升理解与表现；每类都有缺口：追踪错误与自我关注、延迟打断发言轮次、被监视感与不均匀的聚光、文字过载与泛泛或不合时宜的输出。",en:"Outcomes (RQ2): four benefits — easing the burden of being seen, opening channels for participation, making attention and presence visible, better understanding and performance; each with shortfalls: tracking errors and self-focus, late output disrupting turns, feeling watched and uneven spotlight, text overload and generic or ill-timed output.",ko:"결과(RQ2): 네 가지 이점 — 보이는 부담 완화, 참여 통로 확대, 주의·존재감의 가시화, 이해·수행 향상; 각각의 한계: 추적 오류·자기 집중, 발언 순서를 깨는 지연, 감시받는 느낌과 불균등한 스포트라이트, 텍스트 과부하와 일반적이거나 시의적절하지 않은 출력."},
+      {zh:"讨论：AI 以独立参与者加入后，群体可能把它当作社会行动者（CASA），影响、控制与责任成为设计问题；归纳出四对张力：可见 ↔ 被监视、部分参与 ↔ 工作边界、引导 ↔ 独立判断、便利 ↔ 理解。",en:"Discussion: once an AI joins as a participant, groups may treat it as a social actor (CASA), so influence, control and responsibility become design questions; four tensions: visibility vs feeling watched, partial participation vs work boundaries, guidance vs independent judgement, convenience vs understanding.",ko:"논의: AI가 독립 참여자로 들어오면 집단은 이를 사회적 행위자(CASA)로 대할 수 있어 영향력·통제·책임이 설계 문제가 됨; 네 가지 긴장: 가시성 ↔ 감시, 부분 참여 ↔ 업무 경계, 안내 ↔ 독립적 판단, 편의 ↔ 이해."},
+      {zh:"设计启示（RQ2）分三组：如何介入（时机、内容、呈现、位置）；负担与风险（干扰、信息量、回应成本、隐私、透明与问责）；用户控制与情境适应。",en:"Design implications (RQ2) in three groups: how AI intervenes (timing, content, presentation, placement); burdens and risks (interference, information load, response effort, privacy, transparency and accountability); user control and context adaptation.",ko:"설계 시사점(RQ2) 세 묶음: 개입 방식(시점, 내용, 표현, 위치); 부담과 위험(방해, 정보량, 응답 노력, 프라이버시, 투명성·책임); 사용자 통제와 맥락 적응."},
+      {zh:"局限：一人筛选与编码；纳入了 Wizard-of-Oz 与原型；未评估研究质量；10 篇为短文。",en:"Limitations: one researcher screened and coded; Wizard-of-Oz and prototypes included; study quality not appraised; 10 papers are short papers.",ko:"한계: 한 명이 선별·코딩; Wizard-of-Oz·프로토타입 포함; 연구 질 미평가; 10편은 단편 논문."},
       {zh:"核对：纳入研究多为一般会议、教学与团队场景，需确认是否确无面向老年人或在线社区的研究。",en:"To check: included studies are mostly general meetings, teaching and teams; confirm none target older adults or online communities.",ko:"확인: 포함 연구는 대체로 일반 회의·교육·팀; 노년층·온라인 커뮤니티 대상 연구가 없는지 확인."}],
-     stages:["done","done","done","doing","todo"],pct:.4},
+     stages:["done","done","done","done","todo"]},
     {id:"s3",no:"③",name:{zh:"Public / Private AI 系统",en:"Public / Private AI system",ko:"공개/비공개 AI 시스템"},kind:{zh:"异步社区",en:"Asynchronous community",ko:"비동기 커뮤니티"},rq:"RQ2 · RQ3",feeds:["ch5"],
      note:{zh:"设计实践 I：在异步社区中实现并评估公共/私有 AI 系统。",en:"Design Practice I: build and evaluate the public/private AI system in an asynchronous community.",ko:"설계 실천 I: 비동기 커뮤니티에서 공개/비공개 AI 시스템 구현·평가."},
      stages:["doing","todo","todo","todo","todo"]},
@@ -68,7 +71,7 @@ find:[{zh:"方法：按 PRISMA 检索 ACM、IEEE、Scopus、Web of Science（截
      tasks:[{study:"s3"},{t:{zh:"实践一的故事线与内容（小植）",en:"Storyline and content of Practice I (XiaoZhi)",ko:"실천 I의 줄거리와 내용(샤오즈)"},s:"doing"},{t:{zh:"怎样验证方法与框架",en:"How to verify the method and framework",ko:"방법과 틀을 검증하는 방식"},s:"todo"},{t:{zh:"章节写作",en:"Chapter writing",ko:"장 집필"},s:"todo"}]},
     {id:"ch6",no:"Ch.6",rq:"RQ2 · RQ3",pct:0,hero:"types",figs:[],name:{zh:"设计实践 II：同步社区",en:"Design Practice II: Synchronous Community",ko:"설계 실천 II: 동기 커뮤니티"},
      lead:{zh:"面向同步的视频会议平台，用同一套方法再做一次设计实践，看框架与方法能否迁移。",en:"A second design practice on a synchronous videoconference platform, to see whether the framework and method transfer.",ko:"동기 화상회의 플랫폼에서 같은 방법으로 두 번째 설계 실천을 하여 틀과 방법의 이전 가능성을 확인."},
-     core:[{zh:"对象：同步的视频会议社区，AI 介入发生在会议进行之中",en:"Setting: a synchronous videoconference community, where AI acts during the meeting",ko:"대상: 동기 화상회의 커뮤니티, 회의 중 AI 개입"},{zh:"做法：沿用 Ch.4 的五步工具包，设计空间部分来自系统综述 ⑦",en:"Approach: reuse the five-step toolkit of Ch.4; the design space comes from the systematic review ⑦",ko:"방법: 4장의 다섯 단계 툴킷 사용, 설계 공간은 체계적 고찰 ⑦에서"},{zh:"目的：在另一种社区形态里再验证框架与方法，与 Ch.5 对照",en:"Purpose: verify the framework and method in another community form, compared with Ch.5",ko:"목적: 다른 커뮤니티 형태에서 틀과 방법을 재검증하고 5장과 대조"}],
+     core:[{zh:"对象：同步的视频会议社区，AI 介入发生在会议进行之中",en:"Setting: a synchronous videoconference community, where AI acts during the meeting",ko:"대상: 동기 화상회의 커뮤니티, 회의 중 AI 개입"},{zh:"做法：沿用 Ch.4 的五步工具包，设计空间部分来自系统综述 ⑦",en:"Approach: reuse the five-step toolkit of Ch.4; the design space comes from the systematic review ⑦",ko:"방법: 4장의 다섯 단계 툴킷 사용, 설계 공간은 체계적 고찰 ⑦에서"},{zh:"（2026-12-20 更新）设计依据：综述 ⑦ 的四对张力与三组设计启示；评估要跨多次会话、放进真实会议，避免只测新奇效应",en:"(Updated 2026-12-20) Design basis: the four tensions and three groups of design implications from review ⑦; evaluate across several sessions in real meetings, not only novelty",ko:"(2026-12-20 업데이트) 설계 근거: 고찰 ⑦의 네 가지 긴장과 세 묶음의 설계 시사점; 신기성만 측정하지 않도록 여러 회기·실제 회의에서 평가"},{zh:"目的：在另一种社区形态里再验证框架与方法，与 Ch.5 对照",en:"Purpose: verify the framework and method in another community form, compared with Ch.5",ko:"목적: 다른 커뮤니티 형태에서 틀과 방법을 재검증하고 5장과 대조"}],
      tasks:[{study:"s5"},{t:{zh:"设计思路（还没想好）",en:"Design idea (not settled)",ko:"설계 아이디어(미정)"},s:"todo"},{t:{zh:"章节写作",en:"Chapter writing",ko:"장 집필"},s:"todo"}]},
     {id:"ch7",no:"Ch.7",rq:"RQ1 · RQ2 · RQ3",pct:.05,hero:"gap",figs:[],lit:"ch7",name:{zh:"讨论与结论",en:"Discussion and Conclusion",ko:"논의 및 결론"},
      lead:{zh:"把参与和 AI 介入接起来：一个框架、一套方法、两个设计案例，回答三个研究问题。",en:"Connects participation and AI intervention: a framework, a method and two design cases answer the three research questions.",ko:"참여와 AI 개입을 연결: 틀·방법·두 사례로 세 연구 질문에 답함."},
@@ -76,6 +79,7 @@ find:[{zh:"方法：按 PRISMA 检索 ACM、IEEE、Scopus、Web of Science（截
      tasks:[{t:{zh:"核心概括与三问三答（初稿）",en:"Core summary and three answers (draft)",ko:"핵심 요약과 세 답변(초안)"},s:"doing"},{t:{zh:"贡献、局限与未来工作",en:"Contributions, limitations, future work",ko:"기여·한계·향후 연구"},s:"todo"},{t:{zh:"待验证结果后定稿",en:"Finalise after verification results",ko:"검증 결과 후 확정"},s:"todo"}]}
   ],
   log:[
+    {date:"2026-12-20",text:{zh:"系统综述 ⑦（澳洲的工作）全文稿（1221 Full Text Draft）写完：47 篇、三类目的、五种界面、五种自主性关系、四类益处与缺口、三组设计启示、四对张力。据此更新研究 ⑦ 的发现与进度、Ch.2（2.2.4、2.2.5、2.3.3）、Ch.3（3.1.3、3.2.1–3.2.4）、Ch.6 与 Ch.7（7.3.2），改动处标注了更新日期。",en:"Full-text draft (1221) of the systematic review ⑦ (Australia work) is written: 47 papers, three aims, five interfaces, five autonomy relationships, four outcomes with shortfalls, three groups of design implications, four tensions. Updated study ⑦ findings and progress, Ch.2 (2.2.4, 2.2.5, 2.3.3), Ch.3 (3.1.3, 3.2.1–3.2.4), Ch.6 and Ch.7 (7.3.2); changed items carry an update date.",ko:"체계적 고찰 ⑦(호주 연구) 전문 초안(1221) 완료: 47편, 세 가지 목적, 다섯 인터페이스, 다섯 자율성 관계, 네 가지 결과와 한계, 세 묶음의 설계 시사점, 네 가지 긴장. 연구 ⑦의 발견·진행, 2장(2.2.4, 2.2.5, 2.3.3), 3장(3.1.3, 3.2.1–3.2.4), 6장, 7장(7.3.2)을 갱신하고 변경 항목에 날짜 표시."}},
     {date:"2026-12-08",text:{zh:"设计实践 I（Ch.5）按设计实践类章节重排：背景与目标、用户洞察（阶段一试点）、概念构建、设计实现（技术探针 V1–V4）、结果验证（框架与方法）、设计洞察与小结；怎样算「验证」还没定。",en:"Chapter 5 (Practice I) laid out as a story: problem, phase-1 pilot, findings, insight, phase-2 design and prototype, experiment preview, then a check against the method and framework; how to count as verification is still open.",ko:"5장(실천 I)을 이야기 순서로 정리; 검증 방식은 미정."}},
     {date:"2026-12-09",text:{zh:"设计方法论（Ch.4）分四层：研究视角、设计研究过程、五步工具包（社区情境、参与角色、参与张力、AI 设计空间、概念画布）、具体研究；Ch.3 补入系统综述 ⑦，与 Gardenverse 民族志并列。",en:"Chapter 4 reworked as a five-step toolkit (community context, roles, tension, AI design space, concept canvas); the systematic review ⑦ now sits in Ch.3 beside the Gardenverse ethnography.",ko:"4장을 다섯 단계 툴킷으로 재구성; 체계적 고찰 ⑦을 3장에 Gardenverse 민족지와 나란히 배치."}},
     {date:"2026-12-08",text:{zh:"文献综述（Ch.2）整理为三部分框架，并据已投稿的 Gardenverse 论文 Related Work 填充 2.1、2.2；2.3 与 AI 相关部分待补文献。",en:"Organised Chapter 2 into a three-part framework and filled 2.1 and 2.2 from the Related Work of the Gardenverse paper; 2.3 and the AI parts still need literature.",ko:"2장을 3부 구성으로 정리하고 Gardenverse 논문의 Related Work로 2.1, 2.2를 작성; 2.3과 AI 관련 부분은 문헌 보완 필요."}},
@@ -86,7 +90,7 @@ find:[{zh:"方法：按 PRISMA 检索 ACM、IEEE、Scopus、Web of Science（截
 const UI = {
   title:{zh:"博士课题进度",en:"PhD Project Progress",ko:"박사 과제 진행 현황"},
   sub:{zh:"老年人在线社区有意义参与的 AI 介入设计",en:"AI-mediated interventions for older adults' meaningful participation in online communities",ko:"노년층의 온라인 커뮤니티 의미 있는 참여를 위한 AI 개입 설계"},
-  updated:{zh:"更新于",en:"Updated",ko:"업데이트"},
+  updated:{zh:"更新于",en:"Updated",ko:"업데이트"}, updTag:{zh:"更新",en:"Updated",ko:"업데이트"}, updSrc:{zh:"来源：1221 全文稿",en:"Source: 1221 full-text draft",ko:"출처: 1221 전문 초안"},
   notice:{zh:"当前进度为初始估计值，请以实际情况为准，后续逐项更正。",en:"Progress values are initial estimates and will be corrected item by item.",ko:"진행률은 초기 추정값이며 항목별로 수정됩니다."},
   g_over:{zh:"概览",en:"Overview",ko:"개요"}, g_ch:{zh:"章节",en:"Chapters",ko:"장"}, g_st:{zh:"研究",en:"Studies",ko:"연구"}, g_log:{zh:"记录",en:"Log",ko:"기록"},
   overview:{zh:"总览",en:"Overview",ko:"전체 보기"}, logTitle:{zh:"给导师的更新记录",en:"Updates for supervisors",ko:"지도교수 업데이트 기록"},
@@ -224,12 +228,15 @@ const LIT=[
     claim:"社区的规范、组织方式与协助者的作用，决定参与能否被启动、深化和维持。",
     pts:["参与不均衡、核心成员主导与结构脆弱（Nonnecke & Preece, 2000; Panciera et al., 2009; Patil et al., 2013）。","协助者主动管理社区规范，有助于营造安全的环境（Kraut et al., 2011）。","协助与脚手架：专家帮助新人，可降低焦虑、提升动机（Johri & Yang, 2017）；面向老年人的社区项目中的包容性设计（Xing et al., 2024）。","社区流失率高，难以维持长期承诺（Farzan et al., 2011）。"],
     todo:"补：面向中老年人的线上协助（facilitation）研究，现有多为线下场景（Xing et al., 2024）。"},
-   {id:"s224",src:["s7"],no:"2.2.4",viz:"v224",title:{zh:"平台与技术因素（含 AI）",en:"Platform and technology factors (incl. AI)",ko:"플랫폼·기술 요인 (AI 포함)"},
+   {id:"s224",src:["s7"],upd:"2026-12-20",no:"2.2.4",viz:"v224",title:{zh:"平台与技术因素（含 AI）",en:"Platform and technology factors (incl. AI)",ko:"플랫폼·기술 요인 (AI 포함)"},
     claim:"平台形态与技术支持影响老年人如何表达、如何被看见；AI 是最新一层，既有潜力也有缺口。",
-    pts:["AI 介入同步视频交流的目的可分三类：在场与参与、引导与促进、理解与体验；技术从规则式、感知式到生成式，层次越高，介入越主动、越能理解内容；界面形态有自我呈现、代理、信息展示、自适应界面、环境式五类（系统综述 ⑦，47 篇）。","潜力：降低社交负担、更多且更均衡的参与、更好的理解与表现、更强的社会感知；证据偏重自评与访谈。","缺口与张力：信号与内容解读不准；时机、注意力干扰与控制权；影响力、隐私与公平（系统综述 ⑦）。","平台形态影响参与方式：论坛、社交媒体与 App（Maddali & Lazar, 2020）、微信（Zhou & DiSalvo, 2020）、短视频平台（Tang et al., 2023）、Bilibili（Li & Waycott, 2023）。","表达方式：图片与表情是低风险的表达手段（Khandekar et al., 2019; Kelly & Watts, 2015）。","新的技术形态：VR 园艺导览（Zhao et al., 2025）、协作种植系统 CoRoot（Xu et al., 2024）。"],
+    pts:[{zh:"AI 介入同步视频交流（系统综述 ⑦，47 篇）的目的分三类：在场与参与、会议促进、理解与反思；界面形态有自我呈现、代理、信息展示、自适应界面、环境式五类；技术从规则式、感知式到生成式；AI 与参与者的关系从分析工具到独立参与者，自主性逐级升高。",en:"AI interventions in synchronous video communication (systematic review ⑦, 47 papers) aim at presence and participation, meeting facilitation, or understanding and reflection; interfaces are self-representation, agent, information display, adaptive interface and ambient; technology runs from rule-based to perception-based to generative; AI–participant relationships run from analytics tools to independent participants, with rising autonomy.",ko:"동기 화상 소통에서의 AI 개입(체계적 고찰 ⑦, 47편)은 존재감·참여, 회의 촉진, 이해·성찰을 목표로 하며, 인터페이스는 자기표현, 에이전트, 정보 표시, 적응형, 환경형; 기술은 규칙 기반·인식 기반·생성형; AI와 참여자의 관계는 분석 도구에서 독립 참여자까지 자율성이 높아진다."},
+      {zh:"潜力：减轻被看见的负担，打开更多参与渠道，让注意力与在场可见，提升理解与表现；证据偏重自评与访谈，只有 7 篇测了任务表现。",en:"Potential: easing the burden of being seen, opening channels for participation, making attention and presence visible, better understanding and performance; evidence leans on self-report and interviews, with only 7 papers testing task performance.",ko:"잠재력: 보이는 부담 완화, 참여 통로 확대, 주의·존재감 가시화, 이해·수행 향상; 증거는 자기보고·인터뷰 위주이며 과제 수행 검증은 7편뿐."},
+      {zh:"缺口与张力：追踪与情绪识别不准；输出延迟、泛泛或不合时宜；被监视感、不均匀的聚光与隐私；AI 作为独立参与者时影响难以察觉、控制成本高、责任不清；四对张力：可见 ↔ 被监视、部分参与 ↔ 工作边界、引导 ↔ 独立判断、便利 ↔ 理解（系统综述 ⑦）。",en:"Gaps and tensions: inaccurate tracking and emotion recognition; late, generic or ill-timed output; feeling watched, uneven spotlight and privacy; when AI acts as an independent participant its influence is hard to notice, control is costly and responsibility unclear; four tensions: visibility vs feeling watched, partial participation vs work boundaries, guidance vs independent judgement, convenience vs understanding (systematic review ⑦).",ko:"한계와 긴장: 추적·감정 인식의 부정확; 지연되거나 일반적이거나 시의적절하지 않은 출력; 감시받는 느낌, 불균등한 스포트라이트, 프라이버시; AI가 독립 참여자일 때 영향력을 알아차리기 어렵고 통제 비용이 크며 책임이 불분명; 네 가지 긴장: 가시성 ↔ 감시, 부분 참여 ↔ 업무 경계, 안내 ↔ 독립적 판단, 편의 ↔ 이해(체계적 고찰 ⑦)."},
+      "平台形态影响参与方式：论坛、社交媒体与 App（Maddali & Lazar, 2020）、微信（Zhou & DiSalvo, 2020）、短视频平台（Tang et al., 2023）、Bilibili（Li & Waycott, 2023）。","表达方式：图片与表情是低风险的表达手段（Khandekar et al., 2019; Kelly & Watts, 2015）。","新的技术形态：VR 园艺导览（Zhao et al., 2025）、协作种植系统 CoRoot（Xu et al., 2024）。"],
     todo:"补：技术支持从适老化、社区功能到 AI 介入的演进文献；AI 的四类支持（贡献、消费、互动、审核）；面向老年人的 AI 研究。"},
-   {id:"s225",src:["s7"],no:"2.2.5",viz:"v225",todo:"核对：纳入的 47 篇是否确无面向老年人或在线社区的研究，再下结论。",title:{zh:"小结",en:"Summary",ko:"소결"},
-    claim:"个人、关系、社区实践与协助、平台与技术四类因素相互作用；现有研究很少把这些因素与 AI 介入的具体设计决定联系起来。",pts:["系统综述 ⑦ 显示：AI 介入在一般会议场景已有较多探索，但纳入研究多面向一般会议、教学与团队，缺少面向老年人与在线社区的研究。"]}
+   {id:"s225",src:["s7"],upd:"2026-12-20",no:"2.2.5",viz:"v225",todo:"核对：纳入的 47 篇是否确无面向老年人或在线社区的研究，再下结论。",title:{zh:"小结",en:"Summary",ko:"소결"},
+    claim:"个人、关系、社区实践与协助、平台与技术四类因素相互作用；现有研究很少把这些因素与 AI 介入的具体设计决定联系起来。",pts:[{zh:"系统综述 ⑦（47 篇）显示：AI 介入在一般会议场景已有较多探索（32 篇面向一般会议，15 篇面向教学、头脑风暴等特定活动），证据多来自短时、研究者设定任务的实验；全文稿的场景划分里没有出现老年人或在线社区这一类，仍待逐篇核对后再下结论。",en:"Systematic review ⑦ (47 papers): AI interventions are well explored in general meetings (32 papers on general meetings, 15 on specific activities such as teaching and brainstorming), with evidence mostly from short, researcher-set tasks; older adults and online communities do not appear in the full-text draft's breakdown of settings, which still needs a paper-by-paper check before concluding.",ko:"체계적 고찰 ⑦(47편): 일반 회의에서는 AI 개입이 많이 탐구되었으나(일반 회의 32편, 교육·브레인스토밍 등 특정 활동 15편) 증거는 대체로 짧고 연구자가 정한 과제의 실험에서 나옴; 전문 초안의 상황 구분에는 노년층이나 온라인 커뮤니티가 나타나지 않으며, 결론 전에 논문별 확인이 필요."}]}
   ]},
  {id:"p23",no:"2.3",rq:"RQ3",st:"todo",
   title:{zh:"面向老年人在线社区参与支持的设计方法",en:"Design methods for supporting older adults' online community participation",ko:"노년층의 온라인 커뮤니티 참여 지원을 위한 설계 방법"},
@@ -244,9 +251,10 @@ const LIT=[
     claim:"现有方法能给出设计原则，但很少把对参与的理解接到 AI 介入的具体决定上，这正是 Ch.4 要补的桥梁。",
     pts:["参与式 VR 讲故事框架（Zhao et al., 2025）。","基于证据的在线社区社会化设计（Kraut et al., 2011）。"],
     todo:"补：价值敏感设计、设计空间与框架类方法、面向老年人的设计原则。"},
-   {id:"s233",src:["s7"],no:"2.3.3",title:{zh:"怎样做出并试用 AI 介入",en:"Building and trying AI interventions",ko:"AI 개입을 만들고 시험하는 방법"},
+   {id:"s233",src:["s7"],upd:"2026-12-20",no:"2.3.3",title:{zh:"怎样做出并试用 AI 介入",en:"Building and trying AI interventions",ko:"AI 개입을 만들고 시험하는 방법"},
     claim:"从原型到部署，需要在低风险下试用 AI 介入，并观察老年人的真实反应。",
-    pts:["保真度可分功能系统、Wizard-of-Oz、视频原型和静态概念四类，适合在低风险下先试用 AI 介入（系统综述 ⑦）。","协作种植系统 CoRoot：面向祖孙联结的设计实践（Xu et al., 2024）。"],
+    pts:[{zh:"系统综述 ⑦ 按实现程度分功能系统与 Wizard-of-Oz／原型两类（后者的 AI 由人模拟或仅部分实现，含低保真概念）：47 篇中 7 篇属后者，适合在低风险下先试用 AI 介入，但结果更多反映预期设计而非自动化行为。",en:"Systematic review ⑦ classifies systems as functional or Wizard-of-Oz/prototype (AI simulated by a person or partly implemented, including low-fidelity concepts): 7 of 47 are the latter; they let AI interventions be tried at low risk, but results reflect the intended design more than automated behaviour.",ko:"체계적 고찰 ⑦은 구현 정도에 따라 기능 시스템과 Wizard-of-Oz·프로토타입(AI를 사람이 모사하거나 일부만 구현, 저충실도 개념 포함)으로 구분: 47편 중 7편이 후자이며, 낮은 위험으로 시험해 볼 수 있으나 결과는 자동화된 행동보다 의도한 설계를 반영."},
+      {zh:"评估多为短时：31 篇的实验在 90 分钟以内，仅 2 篇跟踪两周或一学期，新奇效应难以与持续效果区分——提示 Ch.5、Ch.6 的部署需要更长周期（系统综述 ⑦ 的讨论）。",en:"Evaluations are mostly short: 31 sessions lasted 90 minutes or less and only 2 followed users for two weeks or a semester, so novelty is hard to separate from lasting effects — a hint that Ch.5 and Ch.6 deployments need longer periods (review ⑦ discussion).",ko:"평가는 대체로 짧음: 31편이 90분 이내이고 2주~한 학기 추적은 2편뿐이라 신기성 효과와 지속 효과를 구분하기 어려움 — 5·6장 배치는 더 긴 기간이 필요함을 시사(고찰 ⑦ 논의)."},"协作种植系统 CoRoot：面向祖孙联结的设计实践（Xu et al., 2024）。"],
     todo:"补：Wizard-of-Oz、原型迭代与实地部署（对应研究 ②③⑤）。"},
    {id:"s234",no:"2.3.4",title:{zh:"怎样评价有意义的参与",en:"Evaluating meaningful participation",ko:"의미 있는 참여를 평가하는 방법"},
     claim:"评价不能只看活跃度，还要看归属、尊严、自主等体验。",
@@ -349,9 +357,9 @@ const FW=[
     claim:"参与发生在某个场所（同步或异步的社区与平台），围绕某类活动，由不同角色承担。",
     pts:["场所：异步（摄影组、艺术组、微信群）与同步（在线课堂、社交通话、视频会议）两类，Gardenverse 是异步的案例。","活动：日常分享、艺术创作、讲座，以及组织者设计的结构化活动（如 AI 诗歌小测验）。","角色：主动参与与被动参与，阅读本身也是参与；角色可由潜水者逐步走向 leader。"],
     todo:"想：同步社区的场所与活动没有自己的数据，先只写类型，等有素材再补。"},
-   {id:"f313",no:"3.1.3",viz:"f313",src:["s1"],title:{zh:"参与的张力：个体、他人、线索",en:"Tension: self, others, cues",ko:"긴장: 개인, 타인, 단서"},
+   {id:"f313",no:"3.1.3",viz:"f313",src:["s1","s7"],upd:"2026-12-20",title:{zh:"参与的张力：个体、他人、线索",en:"Tension: self, others, cues",ko:"긴장: 개인, 타인, 단서"},
     claim:"同一个社区里，参与的体验由个体的状态、他人的在场和可见的线索共同塑造，由此产生价值，也产生张力。",
-    pts:["个体：自我怀疑，“我该说什么？我适合待在这里吗？”。","他人：社会压力，少数优秀作品占据讨论时，其他人会退缩。","线索：图片加短文字降低表达负担；公开肯定“表达比完美更重要”，让人敢于开口。","价值：支持性的连接、身份的重塑、线下关系与自信的增强。","张力：观察 ↔ 互动，支持 ↔ 独立。"],
+    pts:["个体：自我怀疑，“我该说什么？我适合待在这里吗？”。","他人：社会压力，少数优秀作品占据讨论时，其他人会退缩。","线索：图片加短文字降低表达负担；公开肯定“表达比完美更重要”，让人敢于开口。","价值：支持性的连接、身份的重塑、线下关系与自信的增强。","张力：观察 ↔ 互动，支持 ↔ 独立。",{zh:"对照（同步视频会议）：综述 ⑦ 归纳出四对张力——可见 ↔ 被监视、部分参与 ↔ 工作边界、引导 ↔ 独立判断、便利 ↔ 理解；其中“引导 ↔ 独立判断”与这里的“支持 ↔ 独立”相近。",en:"Comparison (synchronous video): review ⑦ finds four tensions — visibility vs feeling watched, partial participation vs work boundaries, guidance vs independent judgement, convenience vs understanding; “guidance vs independent judgement” is close to the “support vs independence” here.",ko:"비교(동기 화상회의): 고찰 ⑦은 네 가지 긴장을 도출 — 가시성 ↔ 감시, 부분 참여 ↔ 업무 경계, 안내 ↔ 독립적 판단, 편의 ↔ 이해; 이 중 ‘안내 ↔ 독립적 판단’은 여기의 ‘지지 ↔ 독립’과 가깝다."}],
     todo:"想：“张力”要不要作为框架里单独的一层，还是放进 3.3 的分析框架里。"}
   ]},
  {id:"f32",no:"3.2",rq:"RQ2",st:"part",pre:"f32",
@@ -359,20 +367,21 @@ const FW=[
   kw:{zh:["时机","空间","能动性","功能"],en:["Timing","Space","Agency","Function"],ko:["시점","공간","주체성","기능"]},
   role:{zh:"把“AI 可以怎样介入”拆成几个维度（素材：slides 的设计空间图与系统综述 ⑦）",en:"Decompose how AI can intervene into dimensions (source: design-space slide and review ⑦)",ko:"AI 개입 방식을 차원으로 분해 (설계 공간 슬라이드, 고찰 ⑦)"},
   subs:[
-   {id:"f321",src:["s7"],no:"3.2.1",title:{zh:"时机：前、中、后",en:"Timing: before, during, after",ko:"시점: 전, 중, 후"},
+   {id:"f321",src:["s7"],upd:"2026-12-20",no:"3.2.1",title:{zh:"时机：前、中、后",en:"Timing: before, during, after",ko:"시점: 전, 중, 후"},
     claim:"AI 在参与之前、之中还是之后介入，决定了它是铺垫、陪伴还是回顾。",
-    pts:["系统综述 ⑦ 的设计启示：会前提醒议程等关键信息，会中给高层摘要，会后支持回顾与反思。","强度随阶段变化：早期可以更主动，协作稳定后更谨慎，定期跟进比持续打扰更有帮助。"],
+    pts:["系统综述 ⑦ 的设计启示：会前提醒议程等关键信息，会中给高层摘要，会后支持回顾与反思。","强度随阶段变化：早期可以更主动，协作稳定后更谨慎，定期跟进比持续打扰更有帮助。",{zh:"全文稿 4.4.1：提示要合上当下的情境（如在小组沉默时给出）；时间提醒用温和的建议而不是硬性限制；反馈随会议阶段变化（会前回顾上次的行动建议，会后看事件摘要）。",en:"Full-text draft 4.4.1: match cues to the moment (for example when the group has gone quiet); phrase time reminders as gentle suggestions, not hard limits; change feedback with the meeting stage (before: recall last time's suggestions; after: event highlights).",ko:"전문 초안 4.4.1: 단서는 상황에 맞게(예: 모임이 조용해졌을 때); 시간 알림은 강제 제한이 아닌 부드러운 제안으로; 피드백은 회의 단계에 따라 변화(회의 전: 지난번 제안 상기, 회의 후: 사건 요약)."}],
     todo:"想：时机与 Gardenverse 里“发起、深化、维持”的三个阶段是否对应，对应的话在 3.3 里连。"},
-   {id:"f322",src:["s7"],no:"3.2.2",title:{zh:"空间与角色：前台、后台",en:"Space and role: frontstage, backstage",ko:"공간과 역할: 무대 앞, 무대 뒤"},
+   {id:"f322",src:["s7"],upd:"2026-12-20",no:"3.2.2",title:{zh:"空间与角色：前台、后台",en:"Space and role: frontstage, backstage",ko:"공간과 역할: 무대 앞, 무대 뒤"},
     claim:"AI 出现在公开的前台，还是在后台悄悄支持，同时也是它扮演什么角色：在人们之中、带领人，还是在人背后。",
-    pts:["前台可见度高：支持集体审视，但可见的存在会触发社交规范，人们可能过度回应它。","后台可见度低：私下提供支持，避免被评判，但要防止只用来强化自己的立场。","角色：定位成对人的支持（如助教式）比同伴或老师更被接受，期待要与能力匹配（系统综述 ⑦）。"]},
-   {id:"f323",src:["s7"],no:"3.2.3",title:{zh:"能动性与功能",en:"Agency and function",ko:"주체성과 기능"},
+    pts:["前台可见度高：支持集体审视，但可见的存在会触发社交规范，人们可能过度回应它。","后台可见度低：私下提供支持，避免被评判，但要防止只用来强化自己的立场。","角色：定位成对人的支持（如助教式）比同伴或老师更被接受，期待要与能力匹配（系统综述 ⑦）。",{zh:"位置：公共空间里的 AI 容易被批判性审视，但社会规范会让人们继续与它互动，反而给了它更多影响讨论的机会；给人们一个“先不含 AI”的空间，让他们先说出自己的想法，有助于保持独立观点（全文稿 4.4.1）。",en:"Placement: an AI in the shared space invites critical evaluation, yet social norms keep people engaging with it, giving it more chances to shape the discussion; a human-only space before the agent joins helps people keep independent views (full-text draft 4.4.1).",ko:"위치: 공유 공간의 AI는 비판적으로 검토되기 쉽지만 사회적 규범 때문에 계속 상호작용하게 되어 오히려 토론에 영향을 줄 기회가 늘어남; AI가 들어오기 전 사람만의 공간을 주면 독립적 관점을 유지하는 데 도움(전문 초안 4.4.1)."}]},
+   {id:"f323",src:["s7"],upd:"2026-12-20",no:"3.2.3",title:{zh:"能动性与功能",en:"Agency and function",ko:"주체성과 기능"},
     claim:"AI 有多主动（被动、辅助、主动、自主），做什么事（告知、促进、中介、协调）。",
-    pts:["能动性：参与者希望控制 AI 的内容、时机和动作，过度自动化会降低他们的投入与记忆。","功能：告知、促进、中介、协调四类，对应系统综述 ⑦ 里的目的与界面形态。"]},
-   {id:"f324",no:"3.2.4",title:{zh:"维度怎么定",en:"Settling the dimensions",ko:"차원 확정"},
+    pts:["能动性：参与者希望控制 AI 的内容、时机和动作，过度自动化会降低他们的投入与记忆。","功能：告知、促进、中介、协调四类，对应系统综述 ⑦ 里的目的与界面形态。",{zh:"综述 ⑦ 把 AI 与参与者的关系分五种，自主性由低到高：分析工具（只处理会议）、受控化身（人决定化身表现什么）、AI 辅助（AI 准备，人决定用不用）、代理（代替人出席）、独立参与者（有自己的角色并决定自己的贡献）；自主性是独立于技术能力的设计选择。",en:"Review ⑦ sorts AI–participant relationships into five levels of rising autonomy: analytics tools (process the meeting), controlled avatars (the person decides what the avatar shows), AI-assisted (AI prepares, people decide whether to use it), proxies (attend in a person's place), independent participants (own role and own contributions); autonomy is a design choice separate from technical capability.",ko:"고찰 ⑦은 AI와 참여자의 관계를 자율성이 높아지는 다섯 단계로 구분: 분석 도구(회의를 처리), 제어형 아바타(사람이 아바타 표현을 결정), AI 보조(AI가 준비하고 사람이 사용 여부 결정), 대리인(사람 대신 참석), 독립 참여자(자기 역할과 기여를 스스로 결정); 자율성은 기술 능력과 별개의 설계 선택."},
+      {zh:"独立参与者出现后，群体可能把它当作社会行动者（CASA），随之产生三个问题：影响（难以察觉）、控制（用起来有社会成本）、责任（可能转嫁给 AI）；成员希望控制 AI 的内容、时机和动作（全文稿 5.1）。",en:"Once an independent participant joins, groups may treat it as a social actor (CASA), raising three questions: influence (hard to notice), control (using it carries a social cost) and responsibility (may shift to the AI); members want control over its content, timing and actions (full-text draft 5.1).",ko:"독립 참여자가 들어오면 집단은 이를 사회적 행위자(CASA)로 대할 수 있어 세 가지 문제가 생김: 영향(알아차리기 어려움), 통제(사용에 사회적 비용), 책임(AI에게 전가될 수 있음); 구성원은 AI의 내용·시점·행동을 통제하길 원함(전문 초안 5.1)."}]},
+   {id:"f324",upd:"2026-12-20",no:"3.2.4",title:{zh:"维度怎么定",en:"Settling the dimensions",ko:"차원 확정"},
     claim:"六个以上的维度容易散，需要收成几个。",
-    pts:["一种收法：收成四个维度（时机、空间、能动性、功能），每个维度是一排取值，一次设计就是在每一排里选一个位置；场景放进 3.1 的场所，角色并入空间。"],
-    todo:"想：这样收是否合适；每个维度的定义来源（文献或综述）要写清楚。"}
+    pts:["一种收法：收成四个维度（时机、空间、能动性、功能），每个维度是一排取值，一次设计就是在每一排里选一个位置；场景放进 3.1 的场所，角色并入空间。",{zh:"对照：综述 ⑦ 自己的设计维度是三个——界面与模态、AI 自主性与关系、AI 技术与实现；它没有单列“时机”和“空间”，时机与位置散在设计启示里。",en:"For comparison: review ⑦ uses three design dimensions — interface and modality, AI autonomy and relationship, AI technology and implementation; timing and space are not separate dimensions there but appear in the design implications.",ko:"비교: 고찰 ⑦의 설계 차원은 세 가지 — 인터페이스·모달리티, AI 자율성·관계, AI 기술·구현; 시점과 공간은 별도 차원이 아니라 설계 시사점에 흩어져 있음."}],
+    todo:"想：这样收是否合适；每个维度的定义来源（文献或综述）要写清楚。对照：原有“被动、辅助、主动、自主”四档能动性，与综述 ⑦ 的五种关系如何对应，待你定。"}
   ]},
  {id:"f33",no:"3.3",rq:"RQ1 · RQ2",st:"todo",
   title:{zh:"概念框架：把 AI 引入社区参与",en:"Conceptual framework: bringing AI into community participation",ko:"개념 틀: 커뮤니티 참여에 AI 도입"},
@@ -809,9 +818,9 @@ const C7=[
     claim:"目前的证据范围有限，验证还没完成。",
     pts:["验证：框架与方法的验证要靠 Ch.5 探针部署的结果，目前还在开发中；Ch.6 同步侧还没有设计。","范围：异步案例集中在微信群和植物话题，能否推广到其他社区和话题，需要谨慎。","对象：参与者是 60 岁以上、愿意使用微信群的老人，不能代表所有老年人。"],
     todo:"想：系统综述 ⑦ 的 47 篇里是否有面向老年人的研究（核对项），会影响「现有研究缺口」这句话。"},
-   {id:"f732",no:"7.3.2",title:D("未来工作","Future work","향후 연구"),
+   {id:"f732",upd:"2026-12-20",no:"7.3.2",title:D("未来工作","Future work","향후 연구"),
     claim:"沿着框架和方法继续往外走。",
-    pts:["把方法用到更多社区形态和更多话题。","探索其他形态的 AI 介入，以及更长时间的部署。"]}]}
+    pts:["把方法用到更多社区形态和更多话题。","探索其他形态的 AI 介入，以及更长时间的部署。",{zh:"在参与者自己的重复性会议里做多次会话研究，并在撤掉工具后再测，区分新奇效应与持续效果；并追踪名誉与依赖等随时间变化的顾虑（全文稿 5.3）。",en:"Run multi-session studies in participants' own recurring meetings and re-test after the tool is withdrawn, to separate novelty from lasting effects; follow concerns such as reputation and reliance over time (full-text draft 5.3).",ko:"참여자 자신의 반복 회의에서 다회기 연구를 하고 도구를 철수한 뒤 다시 측정하여 신기성과 지속 효과를 구분; 평판·의존 같은 우려를 시간에 따라 추적(전문 초안 5.3)."}]}]}
 ];
 Object.assign(LVZ,{
  c7core:()=>{const a=[[D("参与","Participation","참여"),D("情境 + 张力","Context + tension","상황 + 긴장"),PRG,"Ch.3 · 3.1"],[D("AI 介入","AI intervention","AI 개입"),D("时机 · 空间 · 能动性 · 功能","Timing · space · agency · function","시점·공간·주체성·기능"),PRO,"Ch.3 · 3.2"],[D("接起来的方法","The method that links them","연결하는 방법"),D("五步工具包 → 介入概念","Five-step toolkit → intervention concept","다섯 단계 → 개입 개념"),PRP,"Ch.4"],[D("检验","Verification","검증"),D("异步 + 同步两个设计案例","Async + sync design cases","비동기+동기 사례"),"#fff","Ch.5 · Ch.6"]];
@@ -825,7 +834,7 @@ const LS={ch2:LIT,ch3:FW,ch4:DM,ch5:PRA,ch7:C7},LU={ch2:LITUI,ch3:FWUI,ch4:DMUI,
 function litHTML(c){
   const F=c&&c.lit!=="ch2", L=LS[c.lit], U=LU[c.lit];
   const fw=F?LO[c.lit]():`<div class="fw">${L.map((p,i)=>`${i?'<div class="arr">→</div>':""}<button class="mc" data-sc="${p.id}"><div class="t"><span>${p.no} ${esc(T(p.title))}</span></div><div class="m"><span class="tag">${p.rq}</span> <span class="pill ${p.st}">${esc(T(U.st[p.st]))}</span></div><div class="chips" style="margin-top:8px">${T(p.kw).map(k=>`<span class="chip">${esc(k)}</span>`).join("")}</div><div class="m" style="margin-top:8px">${esc(T(p.role))}</div></button>`).join("")}</div>`;
-  const sub=s=>`<div class="lsub" id="${s.id}"><div class="lh"><b>${s.no}</b><h4>${esc(T(s.title))}</h4></div>
+  const sub=s=>`<div class="lsub" id="${s.id}"><div class="lh"><b>${s.no}</b><h4>${esc(T(s.title))}</h4>${s.upd?`<span class="upd">${esc(T(UI.updTag))} ${s.upd} · ${esc(T(UI.updSrc))}</span>`:""}</div>
     <div class="srow nofig"><div><p class="claim">${esc(T(s.claim))}</p>${s.src?`<div class="srcs"><span>${esc(T(D("来源","Source","출처")))}</span>${s.src.map(id=>`<button class="srcchip" ${S[id].feeds.includes(cur)?`data-sc="study-${id}"`:`data-go="${id}"`}>${S[id].no} ${esc(T(S[id].name))} · ${pc(sPct(S[id]))}</button>`).join("")}</div>`:""}${s.pts.length?`<ul class="pts">${s.pts.map(x=>`<li>${esc(T(x))}</li>`).join("")}</ul>`:""}</div></div>${s.viz?LVZ[s.viz]():""}
     ${s.todo?`<div class="lnote"><b>${esc(T(U.need))}</b> ${esc(T(s.todo))}</div>`:""}</div>`;
   return `<div class="sl">${esc(T(U.title))}</div><p class="lead2">${esc(T(U.why))}</p>${fw}<div class="note">${esc(T(U.note))}</div>`+
@@ -879,7 +888,7 @@ function studyBlock(s){
   return `<div class="studyblock" id="study-${s.id}"><div class="sbh"><b>${s.no}</b><h4>${esc(T(s.name))}</h4><span class="tag">${esc(s.rq)}</span><span class="sbk">${esc(T(s.kind))}</span><span class="sbp">${pc(sPct(s))}</span></div>
     <p class="sbn">${esc(T(s.note))}</p>
     <div class="spipe">${s.stages.map((x,i)=>`<span class="sp ${x}">${esc(T(lab[i]))}<small>${esc(T(UI.state[x]))}</small></span>`).join("")}</div>
-    ${s.find?`<h5 class="sbf">${esc(T(UI.findH))}</h5><ul class="core">${s.find.map(x=>`<li>${esc(T(x))}</li>`).join("")}</ul>`:""}</div>`;
+    ${s.find?`<h5 class="sbf">${esc(T(UI.findH))}${s.upd?` <span class="upd">${esc(T(UI.updTag))} ${s.upd} · ${esc(T(UI.updSrc))}</span>`:""}</h5><ul class="core">${s.find.map(x=>`<li>${esc(T(x))}</li>`).join("")}</ul>`:""}</div>`;
 }
 function studyCard(s){
   return `<button class="mc" data-go="${s.id}"><div class="t"><span>${s.no} ${esc(T(s.name))}</span><span class="tag">${pc(sPct(s))}</span></div>
@@ -953,7 +962,7 @@ function viewStudy(s){
   return heroBlock(s.feeds[0]&&CN(s.feeds[0]).hero,CN(s.feeds[0]).heroFit,`<span>${s.no}</span><span class="tag">${esc(s.rq)}</span><span>${esc(T(s.kind))}</span>`,T(s.name),T(s.note),sPct(s),s.no)+
   `<div class="body"><div class="sl">${esc(T(UI.stagesH))}</div>
   <ul class="tasks">${s.stages.map((x,i)=>`<li><span class="dot ${x}"></span><span>${esc(T(UI.stages[i]))}</span>${pill(x)}</li>`).join("")}</ul>
-  ${s.find?`<div class="sl">${esc(T(UI.findH))}</div><ul class="core">${s.find.map(x=>`<li>${esc(T(x))}</li>`).join("")}</ul>`:""}<div class="sl">${esc(T(UI.feeds))}</div><div class="cards">${s.feeds.map(f=>`<button class="mc" data-go="${f}"><div class="t"><span>${CN(f).no} ${esc(T(CN(f).name))}</span><span class="tag">${pc(cPct(CN(f)))}</span></div></button>`).join("")}</div>${npBlock()}</div>`;
+  ${s.find?`<div class="sl">${esc(T(UI.findH))}${s.upd?` <span class="upd">${esc(T(UI.updTag))} ${s.upd} · ${esc(T(UI.updSrc))}</span>`:""}</div><ul class="core">${s.find.map(x=>`<li>${esc(T(x))}</li>`).join("")}</ul>`:""}<div class="sl">${esc(T(UI.feeds))}</div><div class="cards">${s.feeds.map(f=>`<button class="mc" data-go="${f}"><div class="t"><span>${CN(f).no} ${esc(T(CN(f).name))}</span><span class="tag">${pc(cPct(CN(f)))}</span></div></button>`).join("")}</div>${npBlock()}</div>`;
 }
 function viewLog(){
   return heroBlock("","",`<span>${esc(T(UI.updated))} ${DATA.updated}</span>`,T(UI.logTitle),"",undefined,"Log")+
