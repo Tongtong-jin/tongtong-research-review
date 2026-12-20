@@ -492,3 +492,22 @@ body.review-focus .review-marked.review-focused { outline: 2px solid #ab83c8; ou
 .lad.l1{background:#f4f1f8;min-height:96px}.lad.l2{background:#ece3f5;min-height:116px}.lad.l3{background:#e3d6f0;min-height:136px}.lad.l4{background:#d6c3e8;min-height:156px}.lad.l5{background:#c9b0e0;min-height:176px}
 .ladaxis{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:#6b6480}.ladaxis i{flex:1;height:2px;background:linear-gradient(90deg,#d6c3e8,var(--purple))}
 @media(max-width:760px){.ladder{grid-template-columns:1fr}.lad{min-height:0!important}}
+
+.lp{margin:10px 0;line-height:1.85;font-size:14.5px}
+.bgh{font:700 15px var(--serif);margin:22px 0 4px;color:#3d2a5c}
+.tl3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end;margin-top:6px}
+.tc{border:1.5px solid var(--purple);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:5px;font-size:12.5px;line-height:1.5}
+.tc i{display:block;border-radius:6px;background:#cdb9e0}.tc.t1 i{height:14px}.tc.t2 i{height:34px}.tc.t3 i{height:62px;background:#b79bd6}
+.tc b{font:700 13.5px var(--serif)}
+.pos3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pc{border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:6px;font-size:12.5px;line-height:1.5}
+.pc.pub{background:#f2d6bd;border:1.5px solid #c4753a}.pc.pri{background:#cfe6da;border:1.5px solid #4f8a6b}
+.pc .dots{display:flex;gap:4px;flex-wrap:wrap}.pc .dots u{width:11px;height:11px;border-radius:50%;background:#2d2540}
+.pc small{color:#6b6480}
+.oc{display:grid;grid-template-columns:1.1fr 1.1fr 1.4fr;gap:8px;margin:5px 0;font-size:12.5px;line-height:1.5}
+.oc.head{font:600 11.5px var(--mono);color:#6b6480}
+.oc b{background:#e3d6f0;border-radius:10px;padding:7px 9px}.oc .ok{background:#cfe6da;border-radius:10px;padding:7px 9px}.oc .bad{background:#f2d6bd;border-radius:10px;padding:7px 9px}
+.prob4{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
+.pr{flex:1;min-width:130px;background:#f4e3a8;border-radius:12px;padding:10px;font-size:12.5px;line-height:1.5;display:flex;flex-direction:column;gap:4px}
+.prob4 em{align-self:center;font-style:normal;color:#6b4a8b;font-weight:700}
+@media(max-width:760px){.tl3,.pos3{grid-template-columns:1fr}.oc{grid-template-columns:1fr}}
