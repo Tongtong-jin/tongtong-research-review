@@ -23,7 +23,7 @@ const DATA = {
   studies:[
     {id:"s1",no:"①",name:{zh:"Gardenverse 民族志",en:"Gardenverse Ethnography",ko:"Gardenverse 민족지"},kind:{zh:"异步社区",en:"Asynchronous community",ko:"비동기 커뮤니티"},rq:"RQ1",feeds:["ch3"],
      note:{zh:"在 Gardenverse 社区中的参与观察，支撑 RQ1 的参与框架。",en:"Participant observation in the Gardenverse community; underpins the RQ1 participation framework.",ko:"Gardenverse 커뮤니티 참여 관찰. RQ1 참여 프레임워크의 근거."},
-     stages:["done","done","doing","todo","todo"]},
+     stages:["done","done","doing","todo","todo"],pct:.7},
     {id:"s2",no:"②",name:{zh:"WOz AI 介入",en:"WOz AI intervention",ko:"WOz AI 개입"},kind:{zh:"CHI 2026 Poster",en:"CHI 2026 Poster",ko:"CHI 2026 포스터"},rq:"RQ2",feeds:["ch4"],
      note:{zh:"Case 1：前台/后台双智能体方案的 Wizard-of-Oz 探索。",en:"Case 1: Wizard-of-Oz exploration of the frontstage/backstage dual-agent solution.",ko:"Case 1: 무대 앞/뒤 이중 에이전트 방안의 Wizard-of-Oz 탐색."},
      stages:["done","done","done","done","done"]},
