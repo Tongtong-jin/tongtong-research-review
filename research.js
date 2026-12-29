@@ -186,7 +186,7 @@ const VZ={
  v1:()=>{const net=s=>`<div class="net"><span class="chip n-a ${s?"":"fade"}">${MI.work()}${L("work")}</span><span class="chip n-b ${s?"":"fade"}">${MI.org()}${L("org")}</span><span class="chip me">${MI.me()}${L("me")}</span><span class="chip n-c ${s?"":"fade"}">${MI.weak()}${L("weak")}</span><span class="chip n-d strong">${MI.family()}${L("family")}</span></div>`;
   return `<div class="vz two"><div class="pane"><div class="phd">${ICO.people()}<h5>${L("before")}</h5></div>${net(true)}</div><div class="arr">→</div><div class="pane"><div class="phd">${ICO.narrow()}<h5>${L("after")}</h5></div>${net(false)}<div class="out"><span class="lim">${L("limited")}</span>${chips(["info","newrel","pub"],"warn")}</div></div></div>`},
  v2:()=>`<div class="vz split"><div class="box ok"><div class="phd">${ICO.value()}<h5>${L("valT")}</h5></div><ul>${["v1","v2","v3"].map(k=>`<li>${L(k)}</li>`).join("")}</ul></div><div class="but"><b>⇢</b>${L("but")}</div><div class="box bad"><div class="phd">${ICO.retire()}<h5>${L("barT")}</h5></div><div class="chips">${chips(["b1","b2","b3","b4","b5"],"warn")}</div></div></div>`,
- v3:()=>`<div class="vz ladder"><div class="top">${MI.globe()}${L("geo")}</div>
+ v3:()=>`<div class="vz intens"><div class="top">${MI.globe()}${L("geo")}</div>
   ${[["lowT","low","56%"],["midT","mid","78%"],["highT","high","100%"]].map(r=>`<div class="lrow"><span class="lv">${L(r[0])}</span><div class="bar" style="width:${r[2]}">${MI[IM[r[1]]]()}${L(r[1])}</div></div>`).join("")}
   <div class="foot">${L("seen")}</div></div>`,
  v4:()=>`<div class="vz"><div class="quote ibox">${ICO.percept()}<span>${L("quote")}</span></div><h5>${L("wT")}</h5><div class="journey">${[[1,"door"],[2,"magnifier"],[3,"chat"],[4,"reply"],[5,"heart"]].map(([i,ic])=>`<div class="js"><div class="stp"><b>${i}</b>${MI[ic]()}${L("j"+i)}</div><div class="dn">▼</div><div class="wb">${L("w"+i)}</div></div>`).join("")}</div><div class="jq">${L("jq")}</div></div>`,
@@ -194,11 +194,39 @@ const VZ={
  v6:()=>`<div class="vz"><div class="cmp head"><span>${L("pT")}</span><span></span><span>${L("gT")}</span></div>${[[1,"percept"],[2,"understand"],[3,"gen"],[4,"build"]].map(([i,ic])=>`<div class="cmp"><div class="box ok ibox">${ICO[ic]()}<span>${L("p"+i)}</span></div><span class="arr">→</span><div class="box bad">${L("g"+i)}</div></div>`).join("")}</div>`,
  v7:()=>`<div class="vz radial"><div class="side">${chips(["a1","a2","a3"])}</div><div class="hub"><div>${L("hub")}<small>${L("hubS")}</small></div></div><div class="side">${chips(["a4","a5","a6"])}</div></div>`
 };
+function rqFigHTML(){
+  const t=(zh,en,ko)=>esc(T(D(zh,en,ko)));
+  const fo=(x,y,w,h,cls,inner)=>`<foreignObject x="${x}" y="${y}" width="${w}" height="${h}"><div xmlns="http://www.w3.org/1999/xhtml" class="rqf ${cls}">${inner}</div></foreignObject>`;
+  const ar=`<path d="M340 360 Q900 -10 1460 360" fill="none" stroke="#746c7e" stroke-width="4" marker-start="url(#rqa)" marker-end="url(#rqa)"/>`;
+  const svg=`<svg viewBox="0 0 1800 840" role="img" aria-label="${t("图 1.1","Figure 1.1","그림 1.1")}">
+<defs><marker id="rqa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#746c7e"/></marker></defs>
+<rect x="60" y="70" width="1680" height="740" rx="40" fill="#f4f2f8" stroke="#725090" stroke-width="3" stroke-dasharray="14 10"/>
+<rect x="150" y="12" width="1500" height="116" rx="34" fill="#fff" stroke="#725090" stroke-width="2"/>
+${fo(150,12,1500,116,"tt",`<b>${t("研究问题 3 · 设计方法","Research question 3 · Design method","연구 질문 3 · 설계 방법")}</b><span>${t("指导设计者依据对老年人及其社区的理解，确定 AI 的介入角色与形式","Guide designers to decide the role and form of AI intervention from an understanding of older adults and their communities","노년층과 그 커뮤니티에 대한 이해를 바탕으로 AI 개입의 역할과 형태를 정하도록 설계자를 안내")}</span>`)}
+${ar}
+<rect x="690" y="160" width="420" height="110" rx="16" fill="#fff" stroke="#725090" stroke-width="2"/>
+${fo(690,160,420,110,"bx",`<b>${t("研究问题 1 · 参与","Research question 1 · Participation","연구 질문 1 · 참여")}</b><span>${t("体验、实践与影响因素","Experience, practice and shaping factors","경험, 실천, 영향 요인")}</span>`)}
+<rect x="140" y="360" width="340" height="250" rx="26" fill="#fcf0e5" stroke="#725090" stroke-width="4"/>
+${fo(140,360,340,250,"nd",`<b>${t("老年人","Older adults","노년층")}</b><span>${t("退休后的成员","Members after retirement","은퇴 후의 구성원")}</span>`)}
+<rect x="1320" y="360" width="340" height="250" rx="26" fill="#fcf0e5" stroke="#725090" stroke-width="4"/>
+${fo(1320,360,340,250,"nd",`<b>${t("在线兴趣社区","Online interest communities","온라인 관심사 커뮤니티")}</b><span>${t("同步 · 异步社区","Synchronous · asynchronous","동기 · 비동기 커뮤니티")}</span>`)}
+<rect x="690" y="350" width="420" height="270" rx="30" fill="#725090" stroke="#432961" stroke-width="5"/>
+${fo(690,350,420,270,"nd ai",`<b>${t("AI 介入","AI intervention","AI 개입")}</b><span>${t("组织 · 引导 · 调解","Organise · guide · mediate","조직 · 안내 · 중재")}</span>`)}
+<line x1="482" y1="485" x2="688" y2="485" stroke="#746c7e" stroke-width="4" marker-start="url(#rqa)" marker-end="url(#rqa)"/>
+<line x1="1112" y1="485" x2="1318" y2="485" stroke="#746c7e" stroke-width="4" marker-start="url(#rqa)" marker-end="url(#rqa)"/>
+${fo(486,372,198,104,"lb",`<span>${t("支持老年人的有意义参与","Supports older adults' meaningful participation","노년층의 의미 있는 참여를 지원")}</span>`)}
+${fo(1116,372,198,104,"lb",`<span>${t("促进成员互动与社区运转","Promotes member interaction and community running","구성원 상호작용과 커뮤니티 운영을 촉진")}</span>`)}
+<rect x="640" y="660" width="520" height="110" rx="16" fill="#fff" stroke="#725090" stroke-width="3"/>
+${fo(640,660,520,110,"bx",`<b>${t("研究问题 2 · 设计空间","Research question 2 · Design space","연구 질문 2 · 설계 공간")}</b><span>${t("角色、环节、时机、形式、程度","Role, stage, timing, form, degree","역할, 단계, 시점, 형태, 정도")}</span>`)}
+<line x1="900" y1="620" x2="900" y2="658" stroke="#725090" stroke-width="3"/>
+</svg>`;
+  return `<figure class="rqfig" id="rq-figure"><div class="rqscroll">${svg}</div><figcaption>${t("图 1.1　老年人、AI 与在线兴趣社区的关系及研究问题","Figure 1.1  Older adults, AI and online interest communities, and the research questions","그림 1.1　노년층, AI, 온라인 관심사 커뮤니티의 관계와 연구 질문")}</figcaption></figure>`;
+}
 function storyHTML(){
   return `<h3 class="sech" id="c1bg"><b>1.1</b>${esc(T(D("研究背景","Background","연구 배경")))}</h3>`+STORY.map((s,i)=>`<section class="step" id="${s.id}"><div class="rail"><b></b></div><div class="sc"><h3>${esc(T(s.title))}</h3>
     <div class="srow ${s.img?"":"nofig"}"><p>${esc(T(s.point))}</p>${s.img?`<figure class="cartoon"><img src="${s.img}" alt="" loading="lazy"></figure>`:""}</div>
     ${VZ[s.viz]()}${s.bridge?`<div class="bridge">↓ ${esc(T(s.bridge))}</div>`:""}</div></section>`).join("")+
-  `<h3 class="sech" id="c1rq"><b>1.2</b>${esc(T(D("研究问题","Research questions","연구 질문")))}</h3><p class="lead2">${esc(T(UI.rqFromStory))}</p><div class="rqs">${DATA.rqs.map(r=>`<div class="rq" id="${r.id.toLowerCase()}"><b>${r.id}</b><span><strong>${esc(T(r.name))}</strong> · ${esc(T(r.text))}</span></div>`).join("")}</div>`;
+  `<h3 class="sech" id="c1rq"><b>1.2</b>${esc(T(D("研究问题","Research questions","연구 질문")))}</h3><p class="lead2">${esc(T(UI.rqFromStory))}</p>${rqFigHTML()}<div class="rqs">${DATA.rqs.map(r=>`<div class="rq" id="${r.id.toLowerCase()}"><b>${r.id}</b><span><strong>${esc(T(r.name))}</strong> · ${esc(T(r.text))}</span></div>`).join("")}</div>`;
 }
 /* ============ Ch.2 文献综述：框架与内容（src: ok 已据你的论文填充 / part 部分填充 / todo 待补文献）============ */
 const LIT=[
