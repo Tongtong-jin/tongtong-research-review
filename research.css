@@ -512,10 +512,10 @@ body.review-focus .review-marked.review-focused { outline: 2px solid #ab83c8; ou
 .prob4 em{align-self:center;font-style:normal;color:#6b4a8b;font-weight:700}
 @media(max-width:760px){.tl3,.pos3{grid-template-columns:1fr}.oc{grid-template-columns:1fr}}
 
-/* Ch.1 draft */
-.tbd{background:#fff1c9;color:#6b5400;border-radius:4px;padding:0 4px;font-size:.92em}
-.dsec{margin-top:30px}
-.dsec .dno{display:grid;place-items:center;min-width:40px;padding:0 6px;height:28px;border-radius:8px;background:var(--purple-dark);color:#fff;font:500 14px var(--mono)}
-.bgh .dno2{font:500 13px var(--mono);color:var(--muted);margin-right:4px}
-details.oldstory{margin:34px 0 10px;border:1px dashed var(--line);border-radius:10px;padding:6px 14px}
-details.oldstory>summary{cursor:pointer;font-size:13px;color:var(--muted);padding:6px 0}
+/* full-text link */
+.fulltext{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:4px 0 26px;padding:14px 18px;border:1px solid var(--line);border-left:4px solid var(--purple-dark);border-radius:10px;background:var(--purple-pale)}
+.fulltext b{font-size:15px}
+.fulltext p{margin:6px 0 0;font-size:13px;line-height:1.7;color:var(--muted)}
+.ftlink{flex:none;padding:8px 14px;border-radius:8px;background:var(--purple-dark);color:#fff;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+.ftlink:hover{opacity:.9}
+@media (max-width:640px){.fulltext{flex-direction:column;align-items:flex-start}}
