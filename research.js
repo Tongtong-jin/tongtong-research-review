@@ -3,7 +3,7 @@
    state: "done" | "doing" | "todo"
    study.stages 顺序固定为 UI.stages；chapter.tasks 里 {study:"s1"} 表示引用某项研究的进度 */
 const DATA = {
-  updated: "2026-12-20",
+  updated: "2026-12-29",
   heroes: {bg:"img/bg.jpg", types:"img/types.jpg", cscw:"img/cscw.jpg", gap:"img/gap.jpg", space:"img/space.jpg", community:"img/community.jpg", dual:"img/dual.jpg"},
   figCaps: {
     bg:{zh:"研究背景：社交网络收窄、参与受限、线上机会与“有意义参与”",en:"Background: narrowing social networks, participation constraints, online opportunities, meaningful participation",ko:"배경: 좁아지는 사회적 관계, 참여 제약, 온라인 기회, 의미 있는 참여"},
@@ -49,10 +49,10 @@ find:[{zh:"方法：按 PRISMA 检索 ACM、IEEE、Scopus、Web of Science（截
      stages:["todo","todo","todo","todo","todo"]}
   ],
   chapters:[
-    {id:"ch1",no:"Ch.1",rq:"",hero:"bg",figs:[],story:true,pct:0.6,hideBottom:true,name:{zh:"绪论",en:"Introduction",ko:"서론"},
-     lead:{zh:"沿着“关系收缩 → 线下受限 → 在线补充 → 参与障碍 → 现有方案不足 → AI 潜力与缺口 → 本研究定位”的逻辑，引出有意义的在线社区参与。",en:"Follows one line of argument — narrowing ties, offline limits, online option, barriers, solution gaps, AI potential and gaps, this study's position — to arrive at meaningful online community participation.",ko:"관계 축소 → 오프라인 한계 → 온라인 보완 → 참여 장벽 → 기존 방안의 한계 → AI 잠재력과 공백 → 본 연구의 위치의 흐름으로 의미 있는 온라인 커뮤니티 참여에 이른다."},
+    {id:"ch1",no:"Ch.1",rq:"",hero:"bg",figs:[],story:true,draft:true,pct:0.6,hideBottom:true,name:{zh:"绪论",en:"Introduction",ko:"서론"},
+     lead:{zh:"从退休转型和在线兴趣社区出发，讨论老年人社会参与的内涵与有意义参与的现实障碍，梳理技术与 AI 介入的已有研究和不足，进而提出研究问题、范围、术语与方法。",en:"Starts from retirement transition and online interest communities, discusses what social participation means and the barriers to meaningful participation, reviews technology and AI interventions and their gaps, and then sets out the research questions, scope, terms and methods.",ko:"은퇴 전환과 온라인 관심사 커뮤니티에서 출발해 노년층 사회 참여의 의미와 의미 있는 참여의 현실적 장벽을 논의하고, 기술·AI 개입 연구와 그 한계를 정리한 뒤 연구 질문, 범위, 용어, 방법을 제시한다."},
      core:[{zh:"六步叙事：关系收缩、线下受限、在线补充、参与障碍、AI 缺口、本研究定位",en:"Six-step story: narrowing ties, offline limits, online option, barriers, AI gap, this study",ko:"여섯 단계 서사: 관계 축소, 오프라인 한계, 온라인 보완, 장벽, AI 공백, 본 연구"},{zh:"核心转向：从功能性支持转向价值敏感的参与支持",en:"Core shift: from functional support to value-sensitive participation support",ko:"핵심 전환: 기능적 지원에서 가치 민감적 참여 지원으로"},{zh:"研究问题 RQ1–RQ3（保持现版本）与贡献",en:"Research questions RQ1–RQ3 (current version unchanged) and contributions",ko:"연구 질문 RQ1–RQ3(현 버전 유지) 및 기여"},{zh:"论文结构",en:"Thesis structure",ko:"논문 구성"}],
-     tasks:[{t:{zh:"写作初稿",en:"First draft",ko:"초고"},s:"todo"}]},
+     tasks:[{t:{zh:"1.1 研究背景、1.2 研究问题与范围、1.3 术语界定：初稿",en:"1.1 Background, 1.2 Questions and scope, 1.3 Terms: first draft",ko:"1.1 배경, 1.2 질문·범위, 1.3 용어: 초고"},s:"done"},{t:{zh:"1.4.1 研究方法（评估方式、数据收集待补）",en:"1.4.1 Methods (evaluation and data collection to add)",ko:"1.4.1 방법(평가·데이터 수집 보완 예정)"},s:"doing"},{t:{zh:"1.4.2 论文框架、创新点与意义、参考文献",en:"1.4.2 Thesis structure, contributions and significance, references",ko:"1.4.2 논문 구성, 기여와 의의, 참고문헌"},s:"todo"}]},
     {id:"ch2",no:"Ch.2",rq:"",hero:"types",figs:[],lit:"ch2",pct:0.3,name:{zh:"文献综述",en:"Literature Review",ko:"문헌고찰"},
      lead:{zh:"文献综述分三部分：在线社区参与的理论基础、影响老年人参与的因素（含技术与 AI）、面向参与支持的设计方法。",en:"The review has three parts: foundations of online community participation, factors shaping older adults' participation (including technology and AI), and design methods for supporting participation.",ko:"문헌고찰은 세 부분: 온라인 커뮤니티 참여의 기반, 노년층 참여에 영향을 주는 요인(기술·AI 포함), 참여 지원을 위한 설계 방법."},
      core:[{zh:"2.1 在线社区参与的理论基础与演进（RQ1）",en:"2.1 Foundations and evolution of online community participation (RQ1)",ko:"2.1 온라인 커뮤니티 참여의 기반과 전개 (RQ1)"},{zh:"2.2 影响老年人参与的因素：个人、关系、社区实践与协助、平台与技术",en:"2.2 Factors: personal, relational, community practice and facilitation, platform and technology",ko:"2.2 요인: 개인, 관계, 커뮤니티 실천·촉진, 플랫폼·기술"},{zh:"2.3 面向参与支持的设计方法（RQ3）",en:"2.3 Design methods for supporting participation (RQ3)",ko:"2.3 참여 지원을 위한 설계 방법 (RQ3)"}],
@@ -90,6 +90,7 @@ find:[{zh:"方法：按 PRISMA 检索 ACM、IEEE、Scopus、Web of Science（截
      tasks:[{t:{zh:"核心概括与三问三答（初稿）",en:"Core summary and three answers (draft)",ko:"핵심 요약과 세 답변(초안)"},s:"doing"},{t:{zh:"贡献、局限与未来工作",en:"Contributions, limitations, future work",ko:"기여·한계·향후 연구"},s:"todo"},{t:{zh:"待验证结果后定稿",en:"Finalise after verification results",ko:"검증 결과 후 확정"},s:"todo"}]}
   ],
   log:[
+    {date:"2026-12-29",text:{zh:"绪论（Ch.1）正文草稿放入本页（来源：飞书草稿 1227）：1.1 研究背景（退休转型、有意义参与的内涵与障碍、技术与 AI 介入的已有研究与不足）、1.2 研究问题与研究范围、1.3 术语界定、1.4.1 研究方法。研究对象统一写作“中老年人”，以退休之后的人群界定。1.4.2 论文框架、创新点与意义、参考文献尚未写。早期的六步叙事图保留在草稿下方，供对照。",en:"Added the Chapter 1 text draft to this page (source: Feishu draft 1227): 1.1 Background (retirement transition, what meaningful participation means and its barriers, prior work on technology and AI interventions and its gaps), 1.2 Research questions and scope, 1.3 Terms, 1.4.1 Methods. The study population is now written as middle-aged and older adults, defined as people after retirement. 1.4.2 Thesis structure, contributions and significance, and references are not written yet. The earlier six-step story is kept below the draft for comparison.",ko:"서론(1장) 본문 초안을 이 페이지에 추가했습니다(출처: Feishu 초안 1227): 1.1 연구 배경, 1.2 연구 질문과 범위, 1.3 용어 정의, 1.4.1 연구 방법. 연구 대상은 은퇴 이후의 중장년·노년층으로 통일했습니다. 1.4.2 논문 구성, 기여와 의의, 참고문헌은 아직 쓰지 않았습니다. 이전의 6단계 서사는 초안 아래에 비교용으로 남겨 두었습니다."}},
     {date:"2026-12-20",text:{zh:"新增内容改为段落并配图（3.2.1 时机、3.2.2 空间位置、2.2.4 结果与缺口）；Ch.6 背景写成五段并配三张图；进度重估：Ch.2 约 25–30%、Ch.3 50%、Ch.6 25%、民族志 ① 70%（现按各项任务状态自动计算）。",en:"New content now in paragraphs with figures (3.2.1 timing, 3.2.2 positions, 2.2.4 outcomes and shortfalls); Ch.6 background written as five sections with three figures; progress re-estimated: Ch.2 30%, Ch.3 45%, Ch.6 15% (estimates, to be confirmed).",ko:"새 내용을 문단과 그림으로 전환(3.2.1 시점, 3.2.2 위치, 2.2.4 결과와 한계); 6장 배경 다섯 부분과 그림 3개; 진행률 재추정: 2장 30%, 3장 45%, 6장 15%(추정, 확인 필요)."}},
     {date:"2026-12-20",text:{zh:"续上条：补充 3.2（时机、空间与角色、能动性与功能，新增自主性五级图）、2.2.4（四类结果与缺口、AI 中介沟通与在线社区里的 AI 角色）、Ch.6 背景（视频会议的问题与现有办法），均据 1221 全文稿。",en:"Follow-up: added to 3.2 (timing, space and role, agency and function, with a new five-level autonomy figure), 2.2.4 (four outcomes with shortfalls, AI-mediated communication and AI roles in online communities) and the Ch.6 background (problems of videoconferencing and existing solutions), all from the 1221 full-text draft.",ko:"추가: 3.2(시점, 공간·역할, 주체성·기능, 자율성 5단계 그림 신규), 2.2.4(네 가지 결과와 한계, AI 매개 소통과 온라인 커뮤니티의 AI 역할), 6장 배경(화상회의의 문제와 기존 해결책)을 1221 전문 초안으로 보강."}},
     {date:"2026-12-20",text:{zh:"系统综述 ⑦（澳洲的工作）全文稿（1221 Full Text Draft）写完：47 篇、三类目的、五种界面、五种自主性关系、四类益处与缺口、三组设计启示、四对张力。据此更新研究 ⑦ 的发现与进度、Ch.2（2.2.4、2.2.5、2.3.3）、Ch.3（3.1.3、3.2.1–3.2.4）、Ch.6 与 Ch.7（7.3.2），改动处标注了更新日期。",en:"Full-text draft (1221) of the systematic review ⑦ (Australia work) is written: 47 papers, three aims, five interfaces, five autonomy relationships, four outcomes with shortfalls, three groups of design implications, four tensions. Updated study ⑦ findings and progress, Ch.2 (2.2.4, 2.2.5, 2.3.3), Ch.3 (3.1.3, 3.2.1–3.2.4), Ch.6 and Ch.7 (7.3.2); changed items carry an update date.",ko:"체계적 고찰 ⑦(호주 연구) 전문 초안(1221) 완료: 47편, 세 가지 목적, 다섯 인터페이스, 다섯 자율성 관계, 네 가지 결과와 한계, 세 묶음의 설계 시사점, 네 가지 긴장. 연구 ⑦의 발견·진행, 2장(2.2.4, 2.2.5, 2.3.3), 3장(3.1.3, 3.2.1–3.2.4), 6장, 7장(7.3.2)을 갱신하고 변경 항목에 날짜 표시."}},
@@ -996,11 +997,16 @@ function viewOverview(){
 
   </div>`;
 }
+function draftHTML(d){
+  const para=t=>`<p class="lp">${esc(t).replace(/【(待补|待确认)：([^】]*)】/g,'<span class="tbd">$1：$2</span>')}</p>`;
+  const head=`<div class="sl" id="chapter-draft">${esc(d.title)} <span class="upd">${esc(T(UI.updTag))} ${d.upd} · ${esc("来源："+d.src)}</span></div>`;
+  return head+d.secs.map(s=>`<div class="sl dsec" id="${s.id}"><b class="dno">${s.no}</b>${esc(s.h)}</div>${s.paras.map(para).join("")}${(s.subs||[]).map(x=>`<h4 class="bgh" id="${x.id}"><span class="dno2">${x.no}</span> ${esc(x.h)}</h4>${x.paras.map(para).join("")}`).join("")}`).join("")+(d.todo?`<div class="lnote">${esc(d.todo)}</div>`:"");
+}
 function bgHTML(b){return `<div class="sl" id="chapter-background">${esc(T(b.title))} <span class="upd">${esc(T(UI.updTag))} ${b.upd} · ${esc(T(UI.updSrc))}</span></div>${b.secs.map(x=>`<h4 class="bgh">${esc(T(x.h))}</h4>${x.paras.map(t=>`<p class="lp">${esc(T(t))}</p>`).join("")}${x.viz?LVZ[x.viz]():""}`).join("")}${b.todo?`<div class="lnote">${esc(b.todo)}</div>`:""}`}
 function viewChapter(c){
   const linked=DATA.studies.filter(s=>s.feeds.includes(c.id));
   return heroBlock(c.hero,c.heroFit,`<span>${c.no}</span>${c.rq?`<span class="tag">${esc(c.rq)}</span>`:""}`,T(c.name),T(c.lead),cPct(c),c.no)+
-  `<div class="body">${c.story?storyHTML():""}${c.lit?litHTML(c):""}${c.bg?bgHTML(c.bg):""}${c.hideBottom?"":`<div class="cols"><div><div class="sl" id="core-content">${esc(T(UI.core))}</div><ul class="core">${c.core.map(x=>`<li>${esc(T(x))}</li>`).join("")}</ul></div>
+  `<div class="body">${c.draft?draftHTML(CH1DRAFT):""}${c.story?(c.draft?`<details class="oldstory"><summary>早期版本：六步叙事与配图（供对照，正文以上方草稿为准）</summary>${storyHTML()}</details>`:storyHTML()):""}${c.lit?litHTML(c):""}${c.bg?bgHTML(c.bg):""}${c.hideBottom?"":`<div class="cols"><div><div class="sl" id="core-content">${esc(T(UI.core))}</div><ul class="core">${c.core.map(x=>`<li>${esc(T(x))}</li>`).join("")}</ul></div>
   <div><div class="sl" id="chapter-progress">${esc(T(UI.prog))}</div><ul class="tasks">${c.tasks.map(t=>{
     if(t.study){const s=S[t.study],st=stOf(sPct(s));return `<li><span class="dot ${st}"></span><button class="link" data-sc="study-${s.id}">${s.no} ${esc(T(s.name))}</button>${pill(st)}</li>`}
     return `<li><span class="dot ${t.s}"></span><span>${esc(T(t.t))}</span>${pill(t.s)}</li>`}).join("")}</ul></div></div>`}
@@ -1024,7 +1030,8 @@ function npBlock(){
 
 function tocHTML(c){
   let h="";
-  if(c.story)h+=[["c1bg","1.1",D("研究背景","Background","연구 배경")],["c1rq","1.2",D("研究问题","Research questions","연구 질문")]].map(x=>`<button class="nav sub p" data-sc="${x[0]}" data-spy="${x[0]}"><span class="no">${x[1]}</span><span class="tx">${esc(T(x[2]))}</span></button>`).join("");
+  if(c.draft)h+=CH1DRAFT.secs.map(s=>`<button class="nav sub p" data-sc="${s.id}" data-spy="${s.id}"><span class="no">${s.no}</span><span class="tx">${esc(s.h)}</span></button>`).join("");
+  else if(c.story)h+=[["c1bg","1.1",D("研究背景","Background","연구 배경")],["c1rq","1.2",D("研究问题","Research questions","연구 질문")]].map(x=>`<button class="nav sub p" data-sc="${x[0]}" data-spy="${x[0]}"><span class="no">${x[1]}</span><span class="tx">${esc(T(x[2]))}</span></button>`).join("");
   if(c.lit){const L=LS[c.lit];h+=L.map(p=>`<button class="nav sub p" data-sc="${p.id}" data-spy="${p.id}"><span class="no">${p.no}</span><span class="tx">${esc(T(p.title))}</span></button>`+p.subs.map(x=>`<button class="nav sub s" data-sc="${x.id}" data-part="${p.id}" data-spy="${x.id}" hidden><span class="no">${x.no}</span><span class="tx">${esc(T(x.title))}</span></button>`).join("")).join("")}
   return h?`<div class="toc">${h}</div>`:"";
 }

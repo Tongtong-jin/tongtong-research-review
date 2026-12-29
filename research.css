@@ -511,3 +511,11 @@ body.review-focus .review-marked.review-focused { outline: 2px solid #ab83c8; ou
 .pr{flex:1;min-width:130px;background:#f4e3a8;border-radius:12px;padding:10px;font-size:12.5px;line-height:1.5;display:flex;flex-direction:column;gap:4px}
 .prob4 em{align-self:center;font-style:normal;color:#6b4a8b;font-weight:700}
 @media(max-width:760px){.tl3,.pos3{grid-template-columns:1fr}.oc{grid-template-columns:1fr}}
+
+/* Ch.1 draft */
+.tbd{background:#fff1c9;color:#6b5400;border-radius:4px;padding:0 4px;font-size:.92em}
+.dsec{margin-top:30px}
+.dsec .dno{display:grid;place-items:center;min-width:40px;padding:0 6px;height:28px;border-radius:8px;background:var(--purple-dark);color:#fff;font:500 14px var(--mono)}
+.bgh .dno2{font:500 13px var(--mono);color:var(--muted);margin-right:4px}
+details.oldstory{margin:34px 0 10px;border:1px dashed var(--line);border-radius:10px;padding:6px 14px}
+details.oldstory>summary{cursor:pointer;font-size:13px;color:var(--muted);padding:6px 0}
